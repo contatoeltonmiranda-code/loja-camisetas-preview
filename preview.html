@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preview interno | Loja de camisetas</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <style>
+    body { padding: 32px var(--pad) 64px; }
+    .pv-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 24px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+    .pv-head p { color: var(--text-2); max-width: 60ch; margin-top: 12px; }
+    .pv-bar { display: flex; flex-wrap: wrap; gap: 24px 40px; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--line); }
+    .pv-brands { display: flex; flex-wrap: wrap; border: 1px solid var(--line); }
+    .pv-brands button { min-height: 44px; padding: 0 16px; display: flex; align-items: center; gap: 10px; font-family: var(--f-mono); font-size: var(--fs-label); letter-spacing: .05em; color: var(--text-2); border-right: 1px solid var(--line); }
+    .pv-brands button:last-child { border-right: 0; }
+    .pv-brands button i { width: 10px; height: 10px; display: block; }
+    .pv-brands button[aria-pressed='true'] { background: var(--text); color: var(--bg); }
+    .pv-links { display: flex; flex-wrap: wrap; gap: 18px; }
+    .pv-frames { display: grid; grid-template-columns: minmax(0, 1fr) 390px; gap: 28px; margin-top: 28px; align-items: start; }
+    .pv-frame { border: 1px solid var(--line); background: var(--bg-2); }
+    .pv-frame header { display: flex; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid var(--line); color: var(--text-3); }
+    .pv-desk { position: relative; width: 100%; aspect-ratio: 1440 / 900; overflow: hidden; }
+    .pv-desk iframe { position: absolute; left: 0; top: 0; width: 1440px; height: 900px; border: 0; transform-origin: 0 0; }
+    .pv-mob iframe { display: block; width: 390px; height: 780px; border: 0; }
+    .pv-notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; margin-top: 48px; }
+    .pv-notes h2 { font-family: var(--f-mono); font-size: var(--fs-label); font-weight: 400; text-transform: uppercase; letter-spacing: .05em; color: var(--text-3); margin-bottom: 14px; }
+    .pv-notes li { color: var(--text-2); font-size: var(--fs-small); padding: 8px 0; border-bottom: 1px solid var(--line); }
+    .pv-notes code { font-family: var(--f-mono); font-size: 12px; color: var(--accent-text); }
+    @media (max-width: 1000px) { .pv-frames { grid-template-columns: 1fr; } .pv-mob { justify-self: center; } }
+  </style>
+</head>
+<body class="page-solid">
+  <div class="pv-head">
+    <div>
+      <h1 class="h2">Loja de camisetas · protótipo</h1>
+      <p>Preview interno para aprovação. Troque o nome da marca abaixo: cor de destaque, logo-texto e tagline mudam no site inteiro. Mídia atual = ilustrações SVG; os slots estão prontos para as fotos e vídeos da Bia.</p>
+    </div>
+    <label class="label" style="display:flex;gap:10px;align-items:center;cursor:pointer"><input type="checkbox" id="slots"> Mostrar slots de mídia</label>
+  </div>
+
+  <div class="pv-bar">
+    <div class="pv-brands" role="group" aria-label="Marca" id="brands"></div>
+    <nav class="pv-links" id="links" aria-label="Páginas">
+      <a class="link" data-href="index.html" target="_blank" rel="noopener">Abrir vitrine</a>
+      <a class="link" data-href="produto.html?p=camiseta-essencial-preto-carvao" target="_blank" rel="noopener">Abrir produto</a>
+      <a class="link" data-href="politicas.html" target="_blank" rel="noopener">Abrir políticas</a>
+    </nav>
+  </div>
+
+  <div class="pv-frames">
+    <div class="pv-frame">
+      <header class="label"><span>Desktop · 1440</span><span id="tag-d"></span></header>
+      <div class="pv-desk" id="desk"><iframe title="Vitrine no desktop" id="f-desk" loading="lazy"></iframe></div>
+    </div>
+    <div class="pv-frame pv-mob">
+      <header class="label"><span>Celular · 390</span><span id="tag-m"></span></header>
+      <iframe title="Produto no celular" id="f-mob" loading="lazy"></iframe>
+    </div>
+  </div>
+
+  <div class="pv-notes">
+    <section>
+      <h2>Interações</h2>
+      <ul>
+        <li>Hero: camiseta trocando de cor (slot de vídeo mudo em loop)</li>
+        <li>Do dobrado ao vestido: rolagem desdobra a peça e veste no manequim; cor troca ao vivo</li>
+        <li>Card: costas no hover, compra rápida por tamanho, voo até o carrinho</li>
+        <li>Produto: troca de cor ao vivo, lupa de tecido, 360° por arrasto, vista em movimento</li>
+        <li>Fita métrica: arraste e veja o tamanho indicado</li>
+        <li>Carrinho lateral salvo no navegador; Finalizar abre o WhatsApp com a mensagem pronta</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Onde trocar</h2>
+      <ul>
+        <li>Marca, cor, WhatsApp, vídeo do hero: <code>assets/js/config.js</code></li>
+        <li>Produtos, medidas, ficha e mídia por produto: <code>assets/js/catalog.js</code></li>
+        <li>Espelho para WooCommerce: <code>assets/data/products.json</code></li>
+        <li>Cores e tipografia: <code>assets/css/tokens.css</code></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Pendências (Elton)</h2>
+      <ul>
+        <li>Nome da marca (VANTO é provisório)</li>
+        <li>Confirmar malha, fio, gramatura e medidas reais da peça</li>
+        <li>Frete (quem paga a troca), prazo de postagem, formas de pagamento</li>
+        <li>CNPJ/CPF responsável e e-mail para a política de privacidade</li>
+        <li>Fotos e vídeos (Bia) e domínio</li>
+      </ul>
+    </section>
+  </div>
+
+  <script src="assets/js/config.js"></script>
+  <script>
+    (function () {
+      const C = window.STORE_CONFIG;
+      let brand = C.brand;
+      const brands = document.getElementById('brands');
+      brands.innerHTML = Object.entries(C.brands).map(([k, b]) => `<button type="button" data-k="${k}" aria-pressed="${k === brand}"><i style="background:${b.accent}"></i>${b.name}</button>`).join('');
+      const desk = document.getElementById('f-desk'), mob = document.getElementById('f-mob');
+      function apply() {
+        const slots = document.getElementById('slots').checked ? '&slots=1' : '';
+        const b = C.brands[brand];
+        document.documentElement.style.setProperty('--accent', b.accent);
+        document.documentElement.style.setProperty('--accent-ink', b.accentInk);
+        document.documentElement.style.setProperty('--accent-text', b.accentText);
+        desk.src = `index.html?marca=${brand}${slots}`;
+        mob.src = `produto.html?p=camiseta-oversized-cafe&marca=${brand}${slots}`;
+        document.querySelectorAll('#links a').forEach((a) => { const h = a.dataset.href; a.href = h + (h.includes('?') ? '&' : '?') + 'marca=' + brand + slots; });
+        document.getElementById('tag-d').textContent = b.name + ' · ' + b.tagline;
+        document.getElementById('tag-m').textContent = b.accent;
+        brands.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x.dataset.k === brand));
+      }
+      brands.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { brand = b.dataset.k; apply(); } });
+      document.getElementById('slots').addEventListener('change', apply);
+      const fit = () => { const w = document.getElementById('desk').clientWidth; desk.style.transform = `scale(${w / 1440})`; };
+      addEventListener('resize', fit); fit(); apply();
+    })();
+  </script>
+</body>
+</html>

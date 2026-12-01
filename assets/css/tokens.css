@@ -1,0 +1,59 @@
+/* =========================================================
+   TOKENS (trocar marca/cor: assets/js/config.js aplica --accent*)
+   No WordPress: viram variaveis globais do tema / Elementor Site Settings.
+   ========================================================= */
+@font-face {
+  font-family: 'Archivo';
+  src: url('../fonts/archivo-var-latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Spline Sans Mono';
+  src: url('../fonts/spline-sans-mono-var-latin.woff2') format('woff2');
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+:root {
+  /* chao preto quente + texto osso */
+  --bg: #0d0c0b;
+  --bg-2: #141311;
+  --bg-3: #1c1a17;
+  --bg-4: #25221e;
+  --line: rgba(237, 230, 218, 0.12);
+  --line-2: rgba(237, 230, 218, 0.24);
+  --text: #ede6da;
+  --text-2: #b4ab9c;
+  --text-3: #8f8778;
+
+  /* destaque (sobrescrito pela marca ativa) */
+  --accent: #b8955a;
+  --accent-ink: #0d0c0b;
+  --accent-text: #c9a86e;
+
+  --f-sans: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --f-mono: 'Spline Sans Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* escala */
+  --fs-display: clamp(3.25rem, 8.4vw, 6rem);
+  --fs-h2: clamp(2.25rem, 5vw, 4rem);
+  --fs-h3: clamp(1.25rem, 1.8vw, 1.5rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-label: 0.75rem;
+
+  --pad: clamp(16px, 3.4vw, 48px);
+  --section: clamp(88px, 11vw, 168px);
+  --header-h: 60px;
+  --radius: 0px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
+  --t-fast: 180ms;
+  --t-med: 420ms;
+  --t-slow: 800ms;
+
+  color-scheme: dark;
+}

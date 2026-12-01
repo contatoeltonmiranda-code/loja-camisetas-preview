@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /preview.html
+
+Sitemap: https://contatoeltonmiranda-code.github.io/loja-camisetas-preview/sitemap.xml

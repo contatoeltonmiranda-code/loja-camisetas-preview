@@ -48,7 +48,7 @@ window.CATALOG = {
     }
   },
 
-  /* media: deixar '' para usar o mockup. Quando a Bia gerar:
+  /* media: deixar vazio = placeholder neutro. So FOTO/VIDEO REAL (nada gerado por IA):
      front/back/macro = imagem (webp), video = mp4 curto mudo,
      frames360 = { pattern: 'assets/media/produtos/<slug>/360-{i}.webp', count: 24 } */
   products: [

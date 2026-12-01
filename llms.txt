@@ -1,10 +1,10 @@
 # VANTO
 
-> Loja online de camisetas básicas masculinas. Duas modelagens (Essencial e Oversized), dez cores, tamanhos P, M, G e GG, R$ 50 cada. O pedido é montado no site e finalizado pelo WhatsApp (+55 14 99897-8309). Nome da marca provisório.
+> Loja online de camisetas básicas masculinas. Duas modelagens (Essencial e Oversized), dez cores, tamanhos P, M, G e GG, R$ 50 cada. O pedido é montado no site e finalizado pelo WhatsApp (+55 14 99897-8309). Imagens das peças: espaços reservados até as fotos reais.
 
 ## Páginas
 
-- [Vitrine](https://contatoeltonmiranda-code.github.io/loja-camisetas-preview/): coleção completa, ficha técnica, guia de medidas e dúvidas frequentes.
+- [Vitrine](https://contatoeltonmiranda-code.github.io/loja-camisetas-preview/): coleção completa, como funciona o pedido, ficha técnica, guia de medidas e dúvidas frequentes.
 - [Camiseta Essencial Preto Carvão](https://contatoeltonmiranda-code.github.io/loja-camisetas-preview/produto.html?p=camiseta-essencial-preto-carvao): exemplo de página de produto com cor, tamanho e quantidade.
 - [Camiseta Oversized Café](https://contatoeltonmiranda-code.github.io/loja-camisetas-preview/produto.html?p=camiseta-oversized-cafe): modelagem ampla, ombro caído.
 - [Políticas](https://contatoeltonmiranda-code.github.io/loja-camisetas-preview/politicas.html): trocas e devoluções (7 dias), entrega e privacidade.

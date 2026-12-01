@@ -1,59 +1,53 @@
 /* =========================================================
-   TOKENS (trocar marca/cor: assets/js/config.js aplica --accent*)
-   No WordPress: viram variaveis globais do tema / Elementor Site Settings.
+   TOKENS v2 (01/12/2026): linguagem da LP Caroline Alves (aprovada "excelente")
+   Valores lidos no CSS real (caroline-alves-lp/preview/assets/style.css) e
+   conferidos por getComputedStyle no preview ao vivo (1440 e 390).
+   No WordPress: Elementor > Site Settings (Global Colors / Global Fonts).
    ========================================================= */
-@font-face {
-  font-family: 'Archivo';
-  src: url('../fonts/archivo-var-latin.woff2') format('woff2');
-  font-weight: 100 900;
-  font-stretch: 62% 125%;
-  font-display: swap;
+
+/* A maiusculo (A, À-Å): o A estilizado da Bevenida e reprovado pelo Elton. A Bevenida vai SEM o A
+   no cmap e o A vem de um subset da Libre Caslon Display (OFL), com a altura de maiuscula igualada
+   (regra aprovada na LP Sandro, 13/11). Assim "VANTO" aparece com A maiusculo de verdade, nunca "VaNTO". */
+@font-face{font-family:"VANTO A maiusculo";font-style:normal;font-weight:400;font-display:swap;
+  src:url("../fonts/libre-caslon-display-a-maiusculo.woff2") format("woff2");
+  unicode-range:U+0041,U+00C0-00C5;size-adjust:103.1%}
+@font-face{font-family:"Bevenida";font-style:normal;font-weight:400;font-display:swap;
+  src:url("../fonts/bevenida-regular-sem-a-maiusculo.woff2") format("woff2")}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:300 700;font-display:swap;
+  src:url("../fonts/montserrat-latin-var.woff2") format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  /* paleta Caroline (literal) */
+  --petroleo:#183D46;
+  --noite:#0F2C33;
+  --marfim:#F5F1E9;
+  --areia:#D8C8B3;
+  --areia-clara:#EAE2D6;
+  --cobre:#A66F53;          /* so texto grande no marfim (3,71:1) */
+  --cobre-texto:#8A5A42;    /* texto pequeno no marfim (5,15:1) */
+  --cobre-claro:#C9967A;    /* sobre petroleo (4,53:1) e noite (5,7:1) */
+  --grafite:#303638;
+  --tinta-clara:#E6DFD3;
+  --grafite-suave:#4A5356;
+
+  /* tipografia Caroline: Bevenida (titulos, so Regular 400) + Montserrat (texto/botoes) */
+  --serif:"VANTO A maiusculo","Bevenida",Georgia,"Times New Roman",serif;
+  --sans:"Montserrat","Segoe UI",system-ui,sans-serif;
+
+  /* ritmo Caroline */
+  --wrap:1200px;
+  --gutter:clamp(22px,5vw,64px);
+  --sec-y:clamp(80px,9vw,136px);
+  --ease:cubic-bezier(.16,1,.3,1);
+  --aba-h:82px;
+  --aba-txt-h:118px;
+
+  /* forma do painel de foto (Caroline .painel: cantos grandes em diagonal) */
+  --painel-r:clamp(90px,13vw,190px) 18px clamp(110px,15vw,230px) 18px;
+  --card-r:clamp(38px,4.2vw,62px) 14px clamp(38px,4.2vw,62px) 14px;
 }
-@font-face {
-  font-family: 'Spline Sans Mono';
-  src: url('../fonts/spline-sans-mono-var-latin.woff2') format('woff2');
-  font-weight: 300 700;
-  font-display: swap;
-}
-
-:root {
-  /* chao preto quente + texto osso */
-  --bg: #0d0c0b;
-  --bg-2: #141311;
-  --bg-3: #1c1a17;
-  --bg-4: #25221e;
-  --line: rgba(237, 230, 218, 0.12);
-  --line-2: rgba(237, 230, 218, 0.24);
-  --text: #ede6da;
-  --text-2: #b4ab9c;
-  --text-3: #8f8778;
-
-  /* destaque (sobrescrito pela marca ativa) */
-  --accent: #b8955a;
-  --accent-ink: #0d0c0b;
-  --accent-text: #c9a86e;
-
-  --f-sans: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
-  --f-mono: 'Spline Sans Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
-
-  /* escala */
-  --fs-display: clamp(3.25rem, 8.4vw, 6rem);
-  --fs-h2: clamp(2.25rem, 5vw, 4rem);
-  --fs-h3: clamp(1.25rem, 1.8vw, 1.5rem);
-  --fs-body: 1rem;
-  --fs-small: 0.875rem;
-  --fs-label: 0.75rem;
-
-  --pad: clamp(16px, 3.4vw, 48px);
-  --section: clamp(88px, 11vw, 168px);
-  --header-h: 60px;
-  --radius: 0px;
-
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-  --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
-  --t-fast: 180ms;
-  --t-med: 420ms;
-  --t-slow: 800ms;
-
-  color-scheme: dark;
-}
+@media (max-width:1024px){:root{--aba-h:70px;--aba-txt-h:100px}}
+@media (max-width:768px){:root{--aba-h:58px;--aba-txt-h:80px}}
+@media (max-width:600px){:root{--aba-h:44px;--aba-txt-h:64px}}
+@media (max-width:420px){:root{--aba-h:38px;--aba-txt-h:58px}}

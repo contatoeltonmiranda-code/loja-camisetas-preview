@@ -3,26 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>VANTO | Camisetas básicas masculinas a R$ 50</title>
+  <title>Camisetas básicas masculinas a R$ 50 | VANTO</title>
   <meta name="description" content="Camisetas básicas masculinas com corte pensado, cores sóbrias e guia de medidas em cm. R$ 50 cada, do P ao GG. Monte o pedido e finalize pelo WhatsApp.">
   <link rel="canonical" href="https://contatoeltonmiranda-code.github.io/loja-camisetas-preview/">
-  <meta name="theme-color" content="#0d0c0b">
+  <meta name="theme-color" content="#183D46">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="VANTO">
-  <meta property="og:title" content="VANTO | Camisetas básicas masculinas a R$ 50">
+  <meta property="og:title" content="Camisetas básicas masculinas a R$ 50 | VANTO">
   <meta property="og:description" content="Camisetas básicas masculinas, R$ 50 cada, do P ao GG. Escolha no site e feche o pedido pelo WhatsApp.">
   <meta property="og:url" content="https://contatoeltonmiranda-code.github.io/loja-camisetas-preview/">
   <meta property="og:image" content="https://contatoeltonmiranda-code.github.io/loja-camisetas-preview/assets/img/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VANTO, camisetas básicas masculinas a R$ 50">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/spline-sans-mono-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/bevenida-regular-sem-a-maiusculo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/montserrat-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/main.css">
-  <script>document.documentElement.classList.add('js');</script>
+  <script>
+  /* conteudo so fica escondido para o reveal se o JS correr; se o JS falhar, tudo volta a ser visivel (Caroline) */
+  document.documentElement.classList.add('js');
+  setTimeout(function(){if(!window.__revealPronto)document.documentElement.classList.remove('js');},2500);
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -63,214 +68,304 @@
 <body>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-  <!-- COMPONENTE: header (no WP: Theme Builder > Header) -->
-  <header class="header">
-    <a class="logo" href="index.html" aria-label="Página inicial"><span data-brand="name">VANTO</span><span class="logo__mark" aria-hidden="true"></span></a>
-    <nav class="nav" aria-label="Principal">
-      <a href="#colecao">Coleção</a>
-      <a href="#caimento">Caimento</a>
-      <a href="#medidas">Medidas</a>
-      <a href="#duvidas">Dúvidas</a>
-    </nav>
-    <div class="header__actions">
-      <button class="icon-btn cart-btn" type="button" aria-label="Abrir carrinho" aria-controls="cart">
-        <span class="cart-btn__label">Carrinho</span><span class="cart-btn__count" data-n="0">0</span>
-      </button>
-      <button class="icon-btn menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
-      </button>
+  <!-- COMPONENTE: linha de marca (estatica, sem barra) + menu do celular. No WP: Theme Builder > Header -->
+  <header class="topo">
+    <div class="wrap topo__in">
+      <a class="marca" href="index.html" aria-label="VANTO, página inicial"><span class="marca__nome" data-brand="name">VANTO</span><span class="marca__sub">Camisetas básicas</span></a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#colecao">Coleção</a>
+        <a href="#como-pedir">Como comprar</a>
+        <a href="#medidas">Medidas</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><svg class="ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-list"/></svg></button>
     </div>
   </header>
+  <!-- carrinho flutuante: sempre ao alcance -->
+  <button class="cart-fab cart-btn" type="button" aria-label="Abrir carrinho" aria-controls="cart">
+    <svg class="ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-shopping-bag"/></svg><span class="cart-fab__label">Carrinho</span><span class="cart-btn__count" data-n="0">0</span>
+  </button>
 
   <nav class="mnav" id="mnav" aria-label="Menu" aria-hidden="true">
-    <button class="icon-btn mnav__close" type="button" aria-label="Fechar menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    <button class="mnav__close" type="button" aria-label="Fechar menu"><svg class="ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-x"/></svg></button>
     <a href="#colecao">Coleção <span>10 peças</span></a>
-    <a href="#caimento">Caimento <span>dobrada > vestida</span></a>
+    <a href="#como-pedir">Como comprar <span>3 passos</span></a>
     <a href="#medidas">Medidas <span>em cm</span></a>
     <a href="#duvidas">Dúvidas <span>pedido e troca</span></a>
-    <p class="mnav__foot label">Pedidos pelo WhatsApp · (14) 99897-8309</p>
+    <p class="mnav__foot">Pedidos pelo WhatsApp (14) 99897-8309</p>
   </nav>
 
   <main id="conteudo">
-    <!-- HERO: slot de video full-bleed (config.js > media.heroVideo). Sem video = camiseta animada. -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero__media" data-slot="hero: video mudo em loop (mp4) + poster">
-        <div class="hero__stage" id="hero-stage"></div>
-        <video class="hero__video" id="hero-video" muted playsinline loop preload="none" aria-hidden="true"></video>
-        <div class="hero__grain" aria-hidden="true"></div>
-      </div>
-      <div class="hero__shade" aria-hidden="true"></div>
-      <div class="hero__corners label" aria-hidden="true"><span>Coleção 01 · Camisetas</span><span>P · M · G · GG</span></div>
-      <div class="hero__inner">
-        <h1 class="hero__title" id="hero-title">
-          <span class="display" data-brand="tagline">Básico com orgulho.</span>
-          <span class="sub">Camisetas básicas masculinas de corte reto e cor sóbria. <b>R$ 50 cada.</b> Você escolhe aqui e fecha o pedido no WhatsApp.</span>
-        </h1>
-        <div class="hero__actions">
-          <a class="btn btn--primary" href="#colecao">Ver coleção <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
-          <a class="link" href="#como-pedir">Como funciona o pedido</a>
+
+    <!-- HERO: foto real em 60% a direita (slot config.js > media.hero) -->
+    <section class="hero" id="inicio" aria-labelledby="h1">
+      <div class="hero__foto" id="hero-foto" data-slot="hero: foto real horizontal 1672x941 + vertical 1122x1402">
+        <div class="ph" role="img" aria-label="Espaço para foto real: homem vestindo a camiseta Essencial">
+          <span class="ph__ico"><svg class="ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-camera"/></svg></span>
+          <span class="ph__info" aria-hidden="true"><span class="ph__k">Foto real</span><span class="ph__t">Modelo vestindo a Essencial, luz natural</span><span class="ph__s">Horizontal 1672 x 941 · vertical 1122 x 1402</span></span>
         </div>
       </div>
-      <div class="hero__foot label">
-        <span class="hero__swatches" id="hero-swatches" aria-hidden="true"></span>
-        <span><b id="hero-color">Preto Carvão</b></span>
-        <span>R$ 50 a peça</span>
+      <div class="wrap hero__in">
+        <div class="hero__texto">
+          <h1 id="h1" class="sr"><span class="h1__a">Camisetas básicas masculinas</span> Básico com <em>orgulho.</em></h1>
+          <p class="hero__lead sr">Corte reto, cor sóbria e medida em centímetros. <b>R$ 50 cada</b>, do P ao GG. Você escolhe aqui e fecha o pedido no WhatsApp.</p>
+          <div class="hero__acoes sr">
+            <a class="btn" href="#colecao"><span>Ver a coleção</span><svg class="btn__ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-t-shirt"/></svg></a>
+            <a class="link" href="#como-pedir">Como funciona o pedido</a>
+          </div>
+          <ul class="cores sr" id="hero-cores" aria-label="Dez cores disponíveis"></ul>
+          <p class="mini sr"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg>Pedido fechado pelo WhatsApp, com frete pelo seu CEP.</p>
+        </div>
       </div>
     </section>
+
+    <!-- FAIXA MARQUEE + SELO -->
+    <div class="faixa" aria-hidden="true">
+      <div class="faixa__vista">
+        <div class="faixa__trilho">
+          <span>Camisetas básicas masculinas</span><i></i><span>R$ 50 a peça</span><i></i><span>Do P ao GG</span><i></i><span>Pedido pelo WhatsApp</span><i></i>
+          <span>Camisetas básicas masculinas</span><i></i><span>R$ 50 a peça</span><i></i><span>Do P ao GG</span><i></i><span>Pedido pelo WhatsApp</span><i></i>
+          <span>Camisetas básicas masculinas</span><i></i><span>R$ 50 a peça</span><i></i><span>Do P ao GG</span><i></i><span>Pedido pelo WhatsApp</span><i></i>
+          <span>Camisetas básicas masculinas</span><i></i><span>R$ 50 a peça</span><i></i><span>Do P ao GG</span><i></i><span>Pedido pelo WhatsApp</span><i></i>
+        </div>
+      </div>
+      <div class="selo selo--faixa">
+        <svg class="selo__anel" viewBox="0 0 200 200"><text><textPath href="#selo-curva" textLength="486" lengthAdjust="spacing">VANTO · CAMISETAS BÁSICAS · R$ 50 ·</textPath></text></svg>
+        <span class="selo__mono">V</span>
+      </div>
+    </div>
 
     <!-- COLECAO: grade alimentada por assets/js/catalog.js (no Woo: loop de produtos) -->
-    <section class="section" id="colecao" aria-labelledby="colecao-title">
-      <div class="section-head">
-        <div>
-          <h2 class="h2" id="colecao-title">Coleção 01</h2>
-          <p class="lead">Duas modelagens e dez cores. Todas a R$ 50, do P ao GG.</p>
-        </div>
-        <div class="filters" role="group" aria-label="Filtrar por modelo">
-          <button class="filter" type="button" data-filter="all" aria-pressed="true">Todas<sup>10</sup></button>
-          <button class="filter" type="button" data-filter="essencial" aria-pressed="false">Essencial<sup>6</sup></button>
-          <button class="filter" type="button" data-filter="oversized" aria-pressed="false">Oversized<sup>4</sup></button>
-        </div>
+    <section class="sec sec--marfim colecao" id="colecao" aria-labelledby="h-colecao">
+      <div class="wrap">
+        <header class="cabeca sr">
+          <p class="pilula pilula--clara">Coleção 01</p>
+          <h2 id="h-colecao">Duas modelagens, <em>dez cores.</em></h2>
+          <p class="lead">Todas a R$ 50, do P ao GG.</p>
+          <div class="ornamento ornamento--clara" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><use href="#i-estrela"/></svg><i></i></div>
+          <div class="filters" role="group" aria-label="Filtrar por modelo">
+            <button class="filter" type="button" data-filter="all" aria-pressed="true">Todas<sup>10</sup></button>
+            <button class="filter" type="button" data-filter="essencial" aria-pressed="false">Essencial<sup>6</sup></button>
+            <button class="filter" type="button" data-filter="oversized" aria-pressed="false">Oversized<sup>4</sup></button>
+          </div>
+        </header>
+        <div class="grid" id="grid" aria-live="polite"></div>
       </div>
-      <div class="grid" id="grid" aria-live="polite"></div>
     </section>
 
-    <!-- DESTAQUE: do dobrado ao vestido (scroll-scrub). Slot: sequencia de frames em config.js > media.foldSequence -->
-    <section class="fold" id="caimento" aria-labelledby="fold-title">
-      <div class="fold__sticky">
-        <div class="fold__copy">
-          <h2 class="sr-only" id="fold-title">Do dobrado ao vestido</h2>
-          <div class="fold__steps">
-            <div class="fold__step is-on">
-                            <h3 class="h3">Parece simples. É esse o ponto.</h3>
-              <p>Camiseta lisa não tem estampa para esconder nada. O que conta é forma, cor e acabamento.</p>
-            </div>
-            <div class="fold__step">
-                            <h3 class="h3">Ombro no lugar, comprimento certo.</h3>
-              <p>A Essencial tem corte reto e cobre o cós da calça. A Oversized tem ombro caído e corpo amplo. As medidas estão logo abaixo, em centímetros.</p>
-            </div>
-            <div class="fold__step">
-                            <h3 class="h3">Cai bem sem você pensar nela.</h3>
-              <p>Gola que segura a forma e manga na medida do braço. Troque a cor aqui e veja na peça.</p>
-            </div>
-          </div>
-          <ol class="fold__progress" aria-label="Etapas"><li><span class="bar"><i></i></span><span class="label">Dobrada</span></li><li><span class="bar"><i></i></span><span class="label">Aberta</span></li><li><span class="bar"><i></i></span><span class="label">Vestida</span></li></ol>
-          <div class="fold__colors swatches" id="fold-colors" role="radiogroup" aria-label="Cor da camiseta na animação"><span class="label">Cor</span></div>
+    <!-- COMO FUNCIONA O PEDIDO -->
+    <section class="sec sec--petroleo funciona" id="como-pedir" aria-labelledby="h-funciona">
+      <div class="aba aba--marfim" aria-hidden="true"></div>
+      <div class="wrap">
+        <header class="cabeca sr">
+          <p class="pilula">Três passos</p>
+          <h2 id="h-funciona">Como funciona o <em>pedido</em></h2>
+          <div class="ornamento" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><use href="#i-estrela"/></svg><i></i></div>
+        </header>
+        <ol class="etapas" role="list">
+          <li class="etapa sr">
+            <div class="circ" aria-hidden="true"><span class="circ__disco"><svg class="ico" viewBox="0 0 256 256"><use href="#i-t-shirt"/></svg></span></div>
+            <span class="pontos" aria-hidden="true"><i></i><i></i><i></i></span>
+            <h3><span class="etapa__n">1.</span> Escolha a peça</h3>
+            <p>Modelagem, cor e tamanho. Na dúvida, a fita de medidas indica o tamanho a partir de uma camiseta sua.</p>
+          </li>
+          <li class="etapa sr">
+            <div class="circ" aria-hidden="true"><span class="circ__disco"><svg class="ico" viewBox="0 0 256 256"><use href="#i-shopping-bag"/></svg></span></div>
+            <span class="pontos" aria-hidden="true"><i></i><i></i><i></i></span>
+            <h3><span class="etapa__n">2.</span> Monte o carrinho</h3>
+            <p>O carrinho fica salvo neste aparelho. Ajuste quantidades e tamanhos quando quiser.</p>
+          </li>
+          <li class="etapa sr">
+            <div class="circ" aria-hidden="true"><span class="circ__disco"><svg class="ico" viewBox="0 0 24 24"><use href="#i-wa"/></svg></span></div>
+            <span class="pontos" aria-hidden="true"><i></i><i></i><i></i></span>
+            <h3><span class="etapa__n">3.</span> Feche no WhatsApp</h3>
+            <p>A mensagem vai pronta com os itens e o total. Frete pelo seu CEP e pagamento por Pix ou cartão, combinados na conversa.</p>
+          </li>
+        </ol>
+        <div class="funciona__cta sr">
+          <a class="btn" href="#colecao"><span>Escolher minha camiseta</span><svg class="btn__ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-t-shirt"/></svg></a>
         </div>
-        <div class="fold__stage" id="fold-stage" data-slot="sequencia: frames dobrada > vestida (canvas)"></div>
-        <div class="fold__scale" aria-hidden="true"><i></i></div>
       </div>
     </section>
 
     <!-- FICHA TECNICA -->
-    <section class="section" id="ficha" aria-labelledby="ficha-title">
-      <div class="spec">
-        <div class="spec__head reveal">
-          <h2 class="h2" id="ficha-title">Ficha técnica</h2>
-          <p class="lead">O que você está comprando, sem adjetivo.</p>
+    <section class="sec sec--noite ficha" id="ficha" aria-labelledby="h-ficha">
+      <div class="aba aba--petroleo aba--dir" aria-hidden="true"></div>
+      <div class="wrap ficha__grid">
+        <div class="ficha__txt">
+          <p class="pilula sr">Ficha técnica</p>
+          <h2 id="h-ficha" class="sr">O que você está comprando, <em class="ficha__nome">sem adjetivo.</em></h2>
+          <ul class="credenciais sr" role="list" aria-label="Resumo">
+            <li class="pilula pilula--cred">Algodão penteado</li>
+            <li class="pilula pilula--cred">160 e 180 g/m²</li>
+            <li class="pilula pilula--cred">P ao GG</li>
+          </ul>
+          <div class="ornamento ornamento--esq sr" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-estrela"/></svg><i></i></div>
+          <dl class="specs sr">
+            <div class="specs__row"><dt>Malha</dt><dd>Algodão penteado<small>Fio 30.1 na Essencial, fio 26.1 na Oversized.</small></dd></div>
+            <div class="specs__row"><dt>Gramatura</dt><dd>160 g/m² e 180 g/m²<small>Essencial e Oversized, nessa ordem.</small></dd></div>
+            <div class="specs__row"><dt>Gola</dt><dd>Ribana 1x1 com reforço na nuca</dd></div>
+            <div class="specs__row"><dt>Costura</dt><dd>Barra e manga com costura dupla</dd></div>
+            <div class="specs__row"><dt>Preço</dt><dd>R$ 50 a peça<small>Sem preço riscado e sem cupom: é o preço.</small></dd></div>
+            <div class="specs__row"><dt>Troca</dt><dd>7 dias para trocar o tamanho<small>Peça sem uso e com etiqueta. <a href="politicas.html#trocas">Ver política de trocas</a>.</small></dd></div>
+          </dl>
         </div>
-        <dl class="spec__list reveal">
-          <div class="spec__row"><dt class="label">Malha</dt><dd>Algodão penteado<small>Fio 30.1 na Essencial, fio 26.1 na Oversized.</small></dd></div>
-          <div class="spec__row"><dt class="label">Gramatura</dt><dd>160 g/m² e 180 g/m²<small>Essencial e Oversized, nessa ordem.</small></dd></div>
-          <div class="spec__row"><dt class="label">Gola</dt><dd>Ribana 1x1 com reforço na nuca</dd></div>
-          <div class="spec__row"><dt class="label">Costura</dt><dd>Barra e manga com costura dupla</dd></div>
-          <div class="spec__row"><dt class="label">Tamanhos</dt><dd>P, M, G e GG<small>Medidas da peça em cm na seção abaixo.</small></dd></div>
-          <div class="spec__row"><dt class="label">Preço</dt><dd>R$ 50 a peça<small>Sem preço riscado e sem cupom: é o preço.</small></dd></div>
-          <div class="spec__row" id="como-pedir"><dt class="label">Pedido</dt><dd>Pelo WhatsApp<small>Você monta o carrinho aqui e fala direto com a marca. Frete e pagamento combinados na conversa.</small></dd></div>
-          <div class="spec__row"><dt class="label">Troca</dt><dd>7 dias para trocar o tamanho<small>Peça sem uso e com etiqueta. <a href="politicas.html#trocas">Ver política de trocas</a>.</small></dd></div>
-        </dl>
+        <figure class="retrato sr">
+          <span class="retrato__nome" aria-hidden="true">VANTO</span>
+          <div class="retrato__m" id="ficha-foto" data-slot="ficha: foto real vertical 1122x1402">
+            <div class="ph ph--escuro" role="img" aria-label="Espaço para foto real: detalhe da gola e da malha">
+              <span class="ph__ico"><svg class="ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-camera"/></svg></span>
+              <span class="ph__info" aria-hidden="true"><span class="ph__k">Foto real</span><span class="ph__t">Detalhe da gola e da malha</span><span class="ph__s">Vertical 1122 x 1402</span></span>
+            </div>
+          </div>
+          <div class="selo selo--retrato" aria-hidden="true">
+            <svg class="selo__anel" viewBox="0 0 200 200"><text><textPath href="#selo-curva" textLength="486" lengthAdjust="spacing">VANTO · CAMISETAS BÁSICAS · R$ 50 ·</textPath></text></svg>
+            <span class="selo__mono">V</span>
+          </div>
+        </figure>
       </div>
     </section>
 
     <!-- MEDIDAS: componente reaproveitado na pagina de produto (drawer) -->
-    <section class="section" id="medidas" aria-labelledby="medidas-title" style="padding-top:0">
-      <div class="section-head">
-        <div>
-          <h2 class="h2" id="medidas-title">Medidas</h2>
-          <p class="lead">Compare com uma camiseta sua. É o jeito mais seguro de acertar o tamanho pela internet.</p>
+    <section class="sec sec--areia medidas" id="medidas" aria-labelledby="h-medidas">
+      <div class="aba aba--noite aba--texto" aria-hidden="true">
+        <div class="aba__faixa">
+          <div class="aba__trilho">
+            <span>Camisetas básicas</span><b>V</b><span>Medida em centímetros</span><b>V</b><span>Camisetas básicas</span><b>V</b>
+            <span>Medida em centímetros</span><b>V</b><span>Camisetas básicas</span><b>V</b><span>Medida em centímetros</span><b>V</b>
+          </div>
         </div>
       </div>
-      <div class="sizes" id="sizes-home"></div>
+      <div class="wrap">
+        <header class="cabeca sr">
+          <p class="pilula pilula--clara">Medidas</p>
+          <h2 id="h-medidas">Compare com uma camiseta <em>sua.</em></h2>
+          <p class="lead">É o jeito mais seguro de acertar o tamanho pela internet.</p>
+          <div class="ornamento ornamento--clara" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><use href="#i-estrela"/></svg><i></i></div>
+        </header>
+        <div class="sizes sr" id="sizes-home"></div>
+      </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="section" id="duvidas" aria-labelledby="duvidas-title" style="padding-top:0">
-      <div class="faq">
-        <div class="spec__head">
-          <h2 class="h2" id="duvidas-title">Dúvidas</h2>
+    <!-- DUVIDAS -->
+    <section class="sec sec--marfim" id="duvidas" aria-labelledby="h-duvidas">
+      <div class="aba aba--areia aba--dir" aria-hidden="true"></div>
+      <div class="wrap faq">
+        <div class="faq__head sr">
+          <p class="pilula pilula--clara">Dúvidas</p>
+          <h2 id="h-duvidas">Antes de <em>pedir</em></h2>
           <p class="lead">Não achou a resposta? Pergunte direto no WhatsApp.</p>
-          <p><a class="link" href="#" data-wa-hello target="_blank" rel="noopener">Falar no WhatsApp</a></p>
+          <a class="btn btn--linha" href="#" data-wa-hello target="_blank" rel="noopener"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>Falar no WhatsApp</span></a>
         </div>
-        <div class="faq__list">
+        <div class="faq__list sr">
           <details>
-            <summary>Como faço o pedido? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary>
+            <summary>Como faço o pedido? <span class="acc__ico" aria-hidden="true"></span></summary>
             <div class="answer"><p>Escolha cor, tamanho e quantidade e adicione ao carrinho. No carrinho, toque em <b>Finalizar pelo WhatsApp</b>: a mensagem já vai pronta com os itens e o total. Depois é só mandar seu nome e endereço.</p></div>
           </details>
           <details>
-            <summary>Quais são as formas de pagamento? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary>
+            <summary>Quais são as formas de pagamento? <span class="acc__ico" aria-hidden="true"></span></summary>
             <div class="answer"><p>Pix ou cartão, combinados na conversa do WhatsApp. O site não faz cobrança.</p></div>
           </details>
           <details>
-            <summary>Quanto custa o frete e qual é o prazo? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary>
+            <summary>Quanto custa o frete e qual é o prazo? <span class="acc__ico" aria-hidden="true"></span></summary>
             <div class="answer"><p>O frete é calculado pelo seu CEP e informado no WhatsApp antes do pagamento, junto com o prazo de entrega.</p></div>
           </details>
           <details>
-            <summary>E se o tamanho não servir? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary>
+            <summary>E se o tamanho não servir? <span class="acc__ico" aria-hidden="true"></span></summary>
             <div class="answer"><p>Você tem 7 dias depois de receber para pedir a troca de tamanho, com a peça sem uso e com etiqueta. Detalhes na <a href="politicas.html#trocas">política de trocas</a>.</p></div>
           </details>
           <details>
-            <summary>Como escolher o tamanho? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary>
+            <summary>Como escolher o tamanho? <span class="acc__ico" aria-hidden="true"></span></summary>
             <div class="answer"><p>Pegue uma camiseta sua que veste bem, estenda na mesa e meça de uma axila à outra. Arraste a fita da seção <a href="#medidas">Medidas</a> até essa medida e ela indica o tamanho.</p></div>
           </details>
           <details>
-            <summary>Como lavar para a camiseta durar mais? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v16M4 12h16"/></svg></summary>
+            <summary>Como lavar para a camiseta durar mais? <span class="acc__ico" aria-hidden="true"></span></summary>
             <div class="answer"><p>Do avesso, em água fria e sem alvejante. Seque à sombra e não use secadora.</p></div>
           </details>
         </div>
       </div>
     </section>
 
-    <section class="closing" aria-labelledby="closing-title">
-      <h2 class="display reveal" id="closing-title">Escolheu? A gente fecha no WhatsApp.</h2>
-      <div class="closing__actions">
-        <a class="btn btn--primary" href="#colecao">Ver coleção <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn--wa" href="#" data-wa-hello target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4.5 19.5 5.6 16A8 8 0 1 1 8.4 18.6L4.5 19.5Z"/><path d="M9.2 8.6c.3 2.7 2.5 5 5.4 5.6l1-1.2-1.6-.9-.8.6a4 4 0 0 1-2-2l.6-.8-.9-1.6-1.7.3Z"/></svg>Falar no WhatsApp</a>
+    <!-- FECHAMENTO: cartao + foto real (slot config.js > media.fechamento) -->
+    <section class="sec contacto" id="pedido" aria-labelledby="h-pedido">
+      <div class="wrap">
+        <div class="palco sr">
+          <span class="cartao__l" aria-hidden="true"></span>
+          <div class="cartao">
+            <div class="cartao__txt">
+              <p class="pilula">Pedido</p>
+              <div class="perfil">
+                <span class="perfil__mono" aria-hidden="true">V</span>
+                <p><span class="perfil__nome" data-brand="name">VANTO</span><span class="perfil__sub">Camisetas básicas</span></p>
+              </div>
+              <h2 id="h-pedido">Escolheu? A gente fecha <em>no WhatsApp.</em></h2>
+              <div class="ornamento ornamento--esq" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-estrela"/></svg><i></i></div>
+              <p class="contacto__p">Monte o carrinho e toque em Finalizar: a mensagem vai pronta com os itens e o total.</p>
+              <a class="btn" href="#" data-wa-hello target="_blank" rel="noopener"><span>WhatsApp: (14) 99897-8309</span><svg class="btn__ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg></a>
+              <ul class="minis" role="list">
+                <li class="mini"><svg class="ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-credit-card"/></svg>Pix ou cartão, combinados na conversa</li>
+                <li class="mini"><svg class="ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-swap"/></svg>7 dias para trocar o tamanho</li>
+              </ul>
+            </div>
+            <figure class="cartao__foto" id="fecho-foto" data-slot="fechamento: foto real vertical 1200x1500">
+              <div class="ph ph--escuro" role="img" aria-label="Espaço para foto real: camisetas dobradas na embalagem">
+                <span class="ph__ico"><svg class="ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-package"/></svg></span>
+                <span class="ph__info" aria-hidden="true"><span class="ph__k">Foto real</span><span class="ph__t">Camisetas dobradas na embalagem</span><span class="ph__s">Vertical 1200 x 1500</span></span>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </div>
+      <div class="contacto__curva" aria-hidden="true">
+        <svg class="curva curva--larga" viewBox="0 0 1440 40" preserveAspectRatio="none"><path d="M0 40V40H300C326 40 330 22 356 22H1084C1110 22 1114 40 1140 40H1440V40Z"/></svg>
+        <svg class="curva curva--estreita" viewBox="0 0 390 30" preserveAspectRatio="none"><path d="M0 30H40C58 30 60 16 78 16H312C330 16 332 30 350 30H390Z"/></svg>
       </div>
     </section>
+
   </main>
 
   <!-- COMPONENTE: rodape -->
-  <footer class="footer">
-    <div class="footer__brand">
-      <a class="logo" href="index.html" aria-label="Página inicial"><span data-brand="name">VANTO</span><span class="logo__mark" aria-hidden="true"></span></a>
-      <p><span data-brand="tagline">Básico com orgulho.</span> Camisetas básicas masculinas com pedido pelo WhatsApp.</p>
+  <footer class="rodape">
+    <div class="selo selo--rodape" aria-hidden="true">
+      <svg class="selo__anel" viewBox="0 0 200 200"><text><textPath href="#selo-curva" textLength="486" lengthAdjust="spacing">VANTO · CAMISETAS BÁSICAS · R$ 50 ·</textPath></text></svg>
+      <span class="selo__mono">V</span>
     </div>
-    <div>
-      <h2>Loja</h2>
-      <ul>
-        <li><a href="index.html#colecao">Coleção</a></li>
-        <li><a href="index.html?linha=essencial#colecao">Essencial</a></li>
-        <li><a href="index.html?linha=oversized#colecao">Oversized</a></li>
-        <li><a href="index.html#medidas">Medidas</a></li>
-      </ul>
+    <div class="wrap rodape__grid">
+      <div class="rodape__marca">
+        <a class="rodape__nome" href="index.html" aria-label="VANTO, página inicial"><span class="rodape__mono" aria-hidden="true">V</span><span><span class="rodape__n" data-brand="name">VANTO</span><span class="rodape__sub">Camisetas básicas</span></span></a>
+        <p class="rodape__frase"><span data-brand="tagline">Básico com orgulho.</span> Camisetas básicas masculinas com pedido pelo WhatsApp.</p>
+        <a class="rodape__wa" href="#" data-wa-hello target="_blank" rel="noopener" aria-label="WhatsApp (14) 99897-8309"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg></a>
+      </div>
+      <nav class="rodape__nav" aria-label="Loja">
+        <p class="rodape__h">Loja</p>
+        <ul role="list">
+          <li><a href="index.html#colecao">Coleção</a></li>
+          <li><a href="index.html?linha=essencial#colecao">Essencial</a></li>
+          <li><a href="index.html?linha=oversized#colecao">Oversized</a></li>
+          <li><a href="index.html#medidas">Medidas</a></li>
+          <li><a href="index.html#duvidas">Dúvidas</a></li>
+        </ul>
+      </nav>
+      <div class="rodape__contactos">
+        <p class="rodape__h">Ajuda</p>
+        <ul role="list" class="rodape__lista">
+          <li><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg><a href="#" data-wa-hello target="_blank" rel="noopener">WhatsApp (14) 99897-8309</a></li>
+          <li><svg class="ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-swap"/></svg><a href="politicas.html#trocas">Trocas e devoluções</a></li>
+          <li><svg class="ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-truck"/></svg><a href="politicas.html#entrega">Entrega</a></li>
+          <li><svg class="ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-checks"/></svg><a href="politicas.html#privacidade">Privacidade</a></li>
+        </ul>
+        <div class="rodape__id">
+          <p>Pedidos pelo WhatsApp, frete pelo CEP.</p>
+          <p>Imagens: espaços reservados para as fotos reais das peças.</p>
+        </div>
+      </div>
     </div>
-    <div>
-      <h2>Ajuda</h2>
-      <ul>
-        <li><a href="index.html#duvidas">Dúvidas</a></li>
-        <li><a href="politicas.html#trocas">Trocas e devoluções</a></li>
-        <li><a href="politicas.html#entrega">Entrega</a></li>
-        <li><a href="politicas.html#privacidade">Privacidade</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Contato</h2>
-      <ul>
-        <li><a href="#" data-wa-hello target="_blank" rel="noopener">WhatsApp (14) 99897-8309</a></li>
-      </ul>
-    </div>
-    <div class="footer__base label">
-      <span>© <span data-year>2026</span> <span data-brand="name">VANTO</span></span>
-      <span>Imagens ilustrativas</span>
+    <div class="rodape__barra">
+      <div class="wrap rodape__barra-in">
+        <p>© <span data-year>2026</span> <span data-brand="name">VANTO</span></p>
+        <a href="politicas.html">Trocas, entrega e privacidade</a>
+        <a class="rodape__topo" href="#inicio"><svg class="ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-cima"/></svg>Voltar para o topo</a>
+      </div>
     </div>
   </footer>
 
@@ -279,20 +374,47 @@
   <aside class="drawer" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
     <div class="drawer__head">
       <h2 id="cart-title">Carrinho</h2>
-      <button class="icon-btn" type="button" data-dismiss aria-label="Fechar carrinho"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      <button class="icon-btn" type="button" data-dismiss aria-label="Fechar carrinho"><svg class="ico" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-x"/></svg></button>
     </div>
     <div class="drawer__body" id="cart-body"></div>
     <div class="drawer__foot" id="cart-foot" hidden>
-      <div class="drawer__total"><span class="label" id="cart-count-label">0 peças</span><strong id="cart-total">R$ 0,00</strong></div>
+      <div class="drawer__total"><span id="cart-count-label">0 peças</span><strong id="cart-total">R$ 0,00</strong></div>
       <p class="drawer__note">Frete e pagamento combinados no WhatsApp. A mensagem vai pronta com seus itens.</p>
-      <a class="btn btn--primary btn--block" id="cart-wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4.5 19.5 5.6 16A8 8 0 1 1 8.4 18.6L4.5 19.5Z"/><path d="M9.2 8.6c.3 2.7 2.5 5 5.4 5.6l1-1.2-1.6-.9-.8.6a4 4 0 0 1-2-2l.6-.8-.9-1.6-1.7.3Z"/></svg>Finalizar pelo WhatsApp</a>
-      <button class="btn btn--ghost btn--block" type="button" data-dismiss>Continuar comprando</button>
+      <a class="btn btn--block" id="cart-wa" href="#" target="_blank" rel="noopener"><span>Finalizar pelo WhatsApp</span><svg class="btn__ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-wa"/></svg></a>
+      <button class="btn btn--linha btn--block" type="button" data-dismiss><span>Continuar comprando</span></button>
     </div>
   </aside>
 
+<!-- sprite:start -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs><path id="selo-curva" d="M100 22.6a77.4 77.4 0 1 1 0 154.8a77.4 77.4 0 1 1 0-154.8"/></defs>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.73 1.2h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+  <symbol id="i-lupa" viewBox="0 0 256 256"><path fill="currentColor" d="m226.83 221.17l-52.7-52.7a84.1 84.1 0 1 0-5.66 5.66l52.7 52.7a4 4 0 0 0 5.66-5.66M36 112a76 76 0 1 1 76 76a76.08 76.08 0 0 1-76-76"/></symbol>
+  <symbol id="i-checks" viewBox="0 0 256 256"><path fill="currentColor" d="M220 128a4 4 0 0 1-4 4h-88a4 4 0 0 1 0-8h88a4 4 0 0 1 4 4m-92-60h88a4 4 0 0 0 0-8h-88a4 4 0 0 0 0 8m88 120h-88a4 4 0 0 0 0 8h88a4 4 0 0 0 0-8M85.17 45.17L56 74.34L42.83 61.17a4 4 0 0 0-5.66 5.66l16 16a4 4 0 0 0 5.66 0l32-32a4 4 0 0 0-5.66-5.66m0 64L56 138.34l-13.17-13.17a4 4 0 1 0-5.66 5.66l16 16a4 4 0 0 0 5.66 0l32-32a4 4 0 0 0-5.66-5.66m0 64L56 202.34l-13.17-13.17a4 4 0 0 0-5.66 5.66l16 16a4 4 0 0 0 5.66 0l32-32a4 4 0 0 0-5.66-5.66"/></symbol>
+  <symbol id="i-cima" viewBox="0 0 256 256"><path fill="currentColor" d="M210.83 162.83a4 4 0 0 1-5.66 0L128 85.66l-77.17 77.17a4 4 0 0 1-5.66-5.66l80-80a4 4 0 0 1 5.66 0l80 80a4 4 0 0 1 0 5.66"/></symbol>
+  <symbol id="i-estrela" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.2 5.4 11.4 12 12-6.6.6-11.4 5.8-12 12-.6-6.2-5.4-11.4-12-12 6.6-.6 11.4-5.8 12-12Z"/></symbol>
+  <symbol id="i-globo" viewBox="0 0 256 256"><path fill="currentColor" d="M128 28a100 100 0 1 0 100 100A100.11 100.11 0 0 0 128 28m92 100a91.4 91.4 0 0 1-8.58 38.76l-48.62-29.91a12.1 12.1 0 0 0-4.68-1.67l-22.820-3.07a12 12 0 0 0-12.56 7l-.4.88h-11.2a4 4 0 0 1-3.6-2.26l-3.8-7.86a11.93 11.93 0 0 0-8.28-6.5l-13.39-2.87l10.6-18.5a4 4 0 0 1 3.47-2h16.71a12 12 0 0 0 5.8-1.5l12.24-6.76a11.8 11.8 0 0 0 2.25-1.6l26.91-24.34a12 12 0 0 0 2.430-14.75l-5.86-10.49A92.17 92.17 0 0 1 220 128m-74.11-90.25l9.6 17.2a4 4 0 0 1-.81 4.92l-26.91 24.34a4.4 4.4 0 0 1-.75.53l-12.24 6.76a4 4 0 0 1-1.93.5H96.14a12 12 0 0 0-10.41 6l-11.86 20.7a4 4 0 0 1-2.75-2.47L59.63 85.6a4 4 0 0 1 .06-3L71 55.81A91.5 91.5 0 0 1 128 36a92.5 92.5 0 0 1 17.89 1.75M36 128a91.52 91.52 0 0 1 20-57.23l-3.71 8.75a12 12 0 0 0-.18 8.88l11.49 30.67a11.93 11.93 0 0 0 8.72 7.52l21.43 4.610a4 4 0 0 1 2.76 2.17l3.8 7.86a12.07 12.07 0 0 0 10.8 6.770h7.64L109 169.85a12 12 0 0 0 2.26 13.15l19.68 20.26a4 4 0 0 1 1 3.47L129.36 220H128a92.1 92.1 0 0 1-92-92m101.6 91.5l2.18-11.29a12.08 12.08 0 0 0-3-10.49l-19.68-20.26a4 4 0 0 1-.71-4.35l13.7-30.74a4 4 0 0 1 4.18-2.33l22.82 3.07a4.1 4.1 0 0 1 1.56.56l49.11 30.2a92.12 92.12 0 0 1-70.16 45.63"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 256 256"><path fill="currentColor" d="m218.83 130.83l-72 72a4 4 0 0 1-5.66-5.66L206.34 132H40a4 4 0 0 1 0-8h166.34l-65.17-65.17a4 4 0 0 1 5.66-5.66l72 72a4 4 0 0 1 0 5.66"/></symbol>
+  <symbol id="i-arrows-clockwise" viewBox="0 0 256 256"><path fill="currentColor" d="M220 48v48a4 4 0 0 1-4 4h-48a4 4 0 0 1 0-8h38.34l-21.45-21.46a84 84 0 0 0-118.09-.69a4 4 0 1 1-5.6-5.72a92 92 0 0 1 129.34.76L212 86.34V48a4 4 0 0 1 8 0m-30.8 138.15a83.44 83.44 0 0 1-58.68 23.91h-.47a83.52 83.52 0 0 1-58.94-24.6L49.66 164H88a4 4 0 0 0 0-8H40a4 4 0 0 0-4 4v48a4 4 0 0 0 8 0v-38.34l21.46 21.45A91.43 91.43 0 0 0 130 218.06h.51a91.45 91.45 0 0 0 64.28-26.19a4 4 0 1 0-5.6-5.72Z"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 256 256"><path fill="currentColor" d="M208 60h-29.87l-14.81-22.22A4 4 0 0 0 160 36H96a4 4 0 0 0-3.32 1.78L77.85 60H48a20 20 0 0 0-20 20v112a20 20 0 0 0 20 20h160a20 20 0 0 0 20-20V80a20 20 0 0 0-20-20m12 132a12 12 0 0 1-12 12H48a12 12 0 0 1-12-12V80a12 12 0 0 1 12-12h32a4 4 0 0 0 3.33-1.78L98.13 44h59.72l14.82 22.22A4 4 0 0 0 176 68h32a12 12 0 0 1 12 12ZM128 92a40 40 0 1 0 40 40a40 40 0 0 0-40-40m0 72a32 32 0 1 1 32-32a32 32 0 0 1-32 32"/></symbol>
+  <symbol id="i-credit-card" viewBox="0 0 256 256"><path fill="currentColor" d="M224 52H32a12 12 0 0 0-12 12v128a12 12 0 0 0 12 12h192a12 12 0 0 0 12-12V64a12 12 0 0 0-12-12M32 60h192a4 4 0 0 1 4 4v28H28V64a4 4 0 0 1 4-4m192 136H32a4 4 0 0 1-4-4v-92h200v92a4 4 0 0 1-4 4m-20-28a4 4 0 0 1-4 4h-32a4 4 0 0 1 0-8h32a4 4 0 0 1 4 4m-64 0a4 4 0 0 1-4 4h-16a4 4 0 0 1 0-8h16a4 4 0 0 1 4 4"/></symbol>
+  <symbol id="i-list" viewBox="0 0 256 256"><path fill="currentColor" d="M220 128a4 4 0 0 1-4 4H40a4 4 0 0 1 0-8h176a4 4 0 0 1 4 4M40 68h176a4 4 0 0 0 0-8H40a4 4 0 0 0 0 8m176 120H40a4 4 0 0 0 0 8h176a4 4 0 0 0 0-8"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 256 256"><path fill="currentColor" d="M220 128a4 4 0 0 1-4 4H40a4 4 0 0 1 0-8h176a4 4 0 0 1 4 4"/></symbol>
+  <symbol id="i-package" viewBox="0 0 256 256"><path fill="currentColor" d="m221.76 69.66l-88-48.18a12 12 0 0 0-11.52 0l-88 48.18A12 12 0 0 0 28 80.18v95.64a12 12 0 0 0 6.24 10.52l88 48.18a11.95 11.95 0 0 0 11.52 0l88-48.18a12 12 0 0 0 6.24-10.52V80.18a12 12 0 0 0-6.24-10.52M126.08 28.5a3.94 3.94 0 0 1 3.84 0L216.67 76L178.5 96.89a4 4 0 0 0-.58-.4l-88-48.18Zm1.92 96L39.33 76l42.23-23.13l88.67 48.54Zm-89.92 54.8a4 4 0 0 1-2.08-3.5V83.29l88 48.16v94.91Zm179.84 0l-85.92 47v-94.85l40-21.89V152a4 4 0 0 0 8 0v-46.82l40-21.89v92.53a4 4 0 0 1-2.08 3.5Z"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 256 256"><path fill="currentColor" d="M220 128a4 4 0 0 1-4 4h-84v84a4 4 0 0 1-8 0v-84H40a4 4 0 0 1 0-8h84V40a4 4 0 0 1 8 0v84h84a4 4 0 0 1 4 4"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 256 256"><path fill="currentColor" d="M232.49 76.2L179.8 23.51a12 12 0 0 0-17 0L23.51 162.83a12 12 0 0 0 0 17l52.69 52.66a12 12 0 0 0 17 0L232.49 93.17a12 12 0 0 0 0-16.97m-5.66 11.31L87.51 226.83a4 4 0 0 1-5.65 0l-52.69-52.69a4 4 0 0 1 0-5.65L64 133.66l29.17 29.17a4 4 0 1 0 5.66-5.66L69.65 128L96 101.66l29.17 29.17a4 4 0 0 0 5.66-5.66L101.65 96L128 69.66l29.17 29.17a4 4 0 1 0 5.66-5.66L133.66 64l34.83-34.83a4 4 0 0 1 5.65 0l52.69 52.69a4 4 0 0 1 0 5.65"/></symbol>
+  <symbol id="i-scissors" viewBox="0 0 256 256"><path fill="currentColor" d="M161 110.87a4 4 0 0 1 1.05-5.56L229.74 59a4 4 0 0 1 4.52 6.61l-67.67 46.3a4 4 0 0 1-5.56-1ZM235.3 196a4 4 0 0 1-5.56 1L136 132.85l-47.53 32.53a32 32 0 1 1-5.84-8c.45.45.89.92 1.31 1.4l45-30.78l-45-30.78c-.42.48-.86 1-1.31 1.4a31.86 31.86 0 1 1 5.84-8l49.69 34l96.09 65.76a4 4 0 0 1 1.05 5.62M77 93a24.4 24.4 0 0 0 2.82-3.38A24 24 0 1 0 77 93m7 87a23.75 23.75 0 0 0-4.15-13.49v-.06A24.5 24.5 0 0 0 77 163a24 24 0 1 0 0 34a23.85 23.85 0 0 0 7-17"/></symbol>
+  <symbol id="i-shopping-bag" viewBox="0 0 256 256"><path fill="currentColor" d="M216 44H40a12 12 0 0 0-12 12v144a12 12 0 0 0 12 12h176a12 12 0 0 0 12-12V56a12 12 0 0 0-12-12m4 156a4 4 0 0 1-4 4H40a4 4 0 0 1-4-4V56a4 4 0 0 1 4-4h176a4 4 0 0 1 4 4ZM172 88a44 44 0 0 1-88 0a4 4 0 0 1 8 0a36 36 0 0 0 72 0a4 4 0 0 1 8 0"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 256 256"><path fill="currentColor" d="M220 48v104a12 12 0 0 1-12 12H89.66l17.17 17.17a4 4 0 0 1-5.66 5.66l-24-24a4 4 0 0 1 0-5.66l24-24a4 4 0 0 1 5.66 5.66L89.66 156H208a4 4 0 0 0 4-4V48a4 4 0 0 0-4-4H96a4 4 0 0 0-4 4v8a4 4 0 0 1-8 0v-8a12 12 0 0 1 12-12h112a12 12 0 0 1 12 12m-52 148a4 4 0 0 0-4 4v8a4 4 0 0 1-4 4H48a4 4 0 0 1-4-4V104a4 4 0 0 1 4-4h118.34l-17.17 17.17a4 4 0 0 0 5.66 5.66l24-24a4 4 0 0 0 0-5.66l-24-24a4 4 0 0 0-5.66 5.66L166.34 92H48a12 12 0 0 0-12 12v104a12 12 0 0 0 12 12h112a12 12 0 0 0 12-12v-8a4 4 0 0 0-4-4"/></symbol>
+  <symbol id="i-t-shirt" viewBox="0 0 256 256"><path fill="currentColor" d="m245.68 64.73l-51.77-28.24A4 4 0 0 0 192 36h-32a4 4 0 0 0-4 4a28 28 0 0 1-56 0a4 4 0 0 0-4-4H64a4 4 0 0 0-1.9.5L10.32 64.73a11.79 11.79 0 0 0-5 15.89l19.28 36.81a12.37 12.37 0 0 0 11 6.57H60v84a12 12 0 0 0 12 12h112a12 12 0 0 0 12-12v-84h24.33a12.37 12.37 0 0 0 11-6.57l19.28-36.81a11.79 11.79 0 0 0-4.93-15.89M35.67 116a4.46 4.46 0 0 1-4-2.28L12.44 76.91a3.79 3.79 0 0 1 1.71-5.15L60 46.74V116ZM188 208a4 4 0 0 1-4 4H72a4 4 0 0 1-4-4V44h24.22a36 36 0 0 0 71.56 0H188Zm55.56-131.09l-19.27 36.81a4.46 4.46 0 0 1-4 2.28H196V46.74l45.85 25a3.79 3.79 0 0 1 1.71 5.17"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 256 256"><path fill="currentColor" d="m251.71 118.52l-14-35A12 12 0 0 0 226.58 76H188V64a4 4 0 0 0-4-4H32a12 12 0 0 0-12 12v112a12 12 0 0 0 12 12h20.29a28 28 0 0 0 55.42 0h56.58a28 28 0 0 0 55.42 0H240a12 12 0 0 0 12-12v-64a4 4 0 0 0-.29-1.48M188 84h38.58a4 4 0 0 1 3.72 2.51L242.09 116H188ZM28 72a4 4 0 0 1 4-4h148v72H28Zm52 140a20 20 0 1 1 20-20a20 20 0 0 1-20 20m84.29-24h-56.58a28 28 0 0 0-55.42 0H32a4 4 0 0 1-4-4v-36h152v18.71A28.05 28.05 0 0 0 164.29 188M192 212a20 20 0 1 1 20-20a20 20 0 0 1-20 20m52-28a4 4 0 0 1-4 4h-20.29A28 28 0 0 0 188 164.29V124h56Z"/></symbol>
+  <symbol id="i-video-camera" viewBox="0 0 256 256"><path fill="currentColor" d="M249.89 76.47a4 4 0 0 0-4.11.2L204 104.53V72a12 12 0 0 0-12-12H32a12 12 0 0 0-12 12v112a12 12 0 0 0 12 12h160a12 12 0 0 0 12-12v-32.53l41.78 27.86A4 4 0 0 0 252 176V80a4 4 0 0 0-2.11-3.53M196 184a4 4 0 0 1-4 4H32a4 4 0 0 1-4-4V72a4 4 0 0 1 4-4h160a4 4 0 0 1 4 4Zm48-15.47l-40-26.67v-27.72l40-26.67Z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 256 256"><path fill="currentColor" d="M202.83 197.17a4 4 0 0 1-5.66 5.66L128 133.66l-69.17 69.17a4 4 0 0 1-5.66-5.66L122.34 128L53.17 58.83a4 4 0 0 1 5.66-5.66L128 122.34l69.17-69.17a4 4 0 1 1 5.66 5.66L133.66 128Z"/></symbol>
+</svg>
+<!-- sprite:end -->
+
   <script src="assets/js/config.js"></script>
   <script src="assets/js/catalog.js"></script>
-  <script src="assets/js/tee.js"></script>
   <script src="assets/js/app.js"></script>
   <script src="assets/js/home.js"></script>
 </body>
